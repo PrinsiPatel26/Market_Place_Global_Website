@@ -1,0 +1,1 @@
+export default function NotFound(){return <section className="section"><div className="container empty-state"><span className="eyebrow">404 Error</span><h1>Page not found</h1><p>The TerraTrade page you requested does not exist.</p><a className="btn btn-primary" href="/">Return Home</a></div></section>}

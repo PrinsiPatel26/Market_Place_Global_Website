@@ -1,0 +1,12 @@
+{
+  "brandTag":"Connecting Agricultural Businesses Across 100+ Countries",
+  "nav":{"home":"Home","marketplace":"Marketplace","buyers":"Buyers","sellers":"Sellers","import":"Import","export":"Export","about":"About Us","login":"Login","join":"Join Free","search":"Search"},
+  "hero":{"eyebrow":"International agriculture marketplace","title":"Connecting Global Agriculture. Empowering Worldwide Trade.","subtitle":"Discover trusted agricultural suppliers, connect with international buyers, and grow your import-export business through one global marketplace.","explore":"Explore Marketplace","join":"Join TerraTrade Free"},
+  "search":{"placeholder":"Search agricultural products, suppliers, or buyers worldwide...","category":"All Categories","country":"All Countries","advanced":"Advanced filters","button":"Search Marketplace"},
+  "common":{"featured":"Featured","verified":"Verified","viewDetails":"View Details","sendEnquiry":"Send Enquiry","viewAll":"View All","compare":"Compare","wishlist":"Wishlist","demo":"Illustrative demo statistics"},
+  "stats":{"network":"Global Business Network","categories":"Agricultural Product Categories","opportunities":"International Trade Opportunities","profiles":"Verified Business Profiles"},
+  "sections":{"categories":"Explore Agricultural Categories","products":"Featured Products","trade":"Global Trade Opportunities","works":"How TerraTrade Works","requirements":"Latest Buyer Requirements","why":"Why choose TerraTrade","import":"Looking to Import Agricultural Products?","export":"Want to Export Your Products Worldwide?"},
+  "footer":{"description":"A trusted global marketplace for agricultural products and international trade connections.","platform":"Marketplace","company":"Company","support":"Support","rights":"© 2026 TerraTrade. All rights reserved.","demo":"Demo marketplace — no real transactions"},
+  "marketplace":{"title":"Agricultural Marketplace","subtitle":"Discover verified products from suppliers around the world.","sort":"Sort","relevance":"Relevance","newest":"Newest","price":"Price","empty":"No products match your filters.","loading":"Loading marketplace..."},
+  "dashboard":{"overview":"Overview","company":"My Company","products":"My Products","addProduct":"Add Product","marketplace":"Browse Marketplace","requirements":"My Requirements","enquiries":"My Enquiries","messages":"Messages","quotations":"Quotations","deals":"My Deals","orders":"Orders","wishlist":"Wishlist","membership":"Membership","settings":"Settings","welcome":"Good morning","demo":"Demo workspace"}
+}
